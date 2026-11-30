@@ -1,0 +1,18 @@
+<form>
+    <input type="Ingrese nombre del producto">
+    <input type="submit" value="">
+</form>
+
+@for (product of products; track product.id) { 
+    <p>{{product.id}}</p>
+    <p>{{product.name}}</p>
+    <p>{{product.price}}</p>
+
+    @if (product.price < 10000) {
+    <p>Esta barato, compralo ya</p>
+}                                    
+
+}
+
+
+  
